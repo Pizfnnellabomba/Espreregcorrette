@@ -12,6 +12,12 @@ namespace proggett_espr_reg
         {
             Console.WriteLine("inserisci la stringa");
             string input=Console.ReadLine();
+            Console.WriteLine("inserisci l'espressione regolare");
+            string espreg=Console.ReadLine();
+            reggespre reggespre = new reggespre();
+            string res = reggespre.result(input, espreg);
+            Console.WriteLine("la stringa che hai unserito fa: " + res );
+            Console.ReadKey();
         }
     }
 }
